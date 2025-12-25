@@ -1,0 +1,24 @@
+{
+  "name": "console-loader",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/background.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "watch": "vite build --watch --mode development"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.3.0",
+    "vite": "^5.4.0"
+  },
+  "overrides": {
+    "cheerio": "1.0.0-rc.12",
+    "rollup": "^4.0.0"
+  }
+}

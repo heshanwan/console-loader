@@ -1,0 +1,75 @@
+<!--
+ * @Author: shane.he
+ * @Date: 2025-12-24 15:40:44
+ * @LastEditTime: 2025-12-24 21:03:23
+ * @Description: 
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Console Loader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <span id="closeBtn" class="close-btn" title="关闭弹窗">&times;</span>
+            <h1>Console Loader</h1>
+            <p class="subtitle">在浏览器控制台中运行第三方库 </p>
+        </header>
+
+        <main class="main-content">
+            <!-- 类型选择 -->
+            <div class="form-group">
+                <label for="codeType">导入类型</label>
+                <select id="codeType" class="select-box">
+                    <option value="link">代码链接</option>
+                    <option value="block">代码块</option>
+                </select>
+            </div>
+
+            <!-- 动态输入区域 -->
+            <div class="form-group" id="inputContainer">
+                  <!-- 代码链接输入（默认隐藏） -->
+                <div id="codeLinkInput" class="input-group">
+                    <label for="codeUrl">代码链接</label>
+                    <input type="url" id="codeUrl" placeholder="https://example.com/code.js">
+                </div>
+                
+                <!-- 默认显示代码块输入 -->
+                <div id="codeBlockInput" class="input-group hidden">
+                    <label for="codeContent">代码内容</label>
+                    <textarea id="codeContent" placeholder="在此粘贴您的代码..."></textarea>
+                </div>
+
+              
+            </div>
+
+            <!-- 操作区域 -->
+            <div class="action-group">
+                <button id="importBtn" class="btn-primary">导入代码</button>
+
+                <div class="switch-group" id="switchSaveBtn">
+                    <label class="switch">
+                        <input type="checkbox" id="saveToDb">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="switch-label">保存库</span>
+                </div>
+            </div>
+
+            <!-- 状态提示 -->
+            <div id="statusMessage" class="status-message hidden"></div>
+        </main>
+
+        <footer class="footer">
+            <p>Console Loader v1.0.0</p>
+            <p>by Shane He</p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
